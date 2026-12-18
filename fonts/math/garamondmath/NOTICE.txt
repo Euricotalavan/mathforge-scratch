@@ -1,0 +1,5 @@
+Notices embedded in the original font files
+
+Copyleft (C) 2018, 2019 Yuansheng Zhao and Xiangdong Zeng
+
+See OFL.txt for the full license.

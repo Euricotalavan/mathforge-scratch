@@ -1,0 +1,5 @@
+Notices embedded in the original font files
+
+© 2014-2021 Adobe (http://www.adobe.com/).
+
+See OFL.txt for the full license.

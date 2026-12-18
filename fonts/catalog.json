@@ -1,0 +1,2262 @@
+{
+  "license": "OFL-1.1",
+  "groups": {
+    "hant": "繁體中文",
+    "math": "數學公式",
+    "serif": "西文襯線",
+    "sans": "無襯線",
+    "display": "封面標題",
+    "mono": "等寬程式",
+    "script": "英文手寫",
+    "hans": "簡中書法"
+  },
+  "families": [
+    {
+      "id": "notoseriftc",
+      "group": "hant",
+      "title": "Noto Serif TC",
+      "description": "繁中明體，適合需要連讀好幾頁的證明。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "NotoSerifTC-Regular.otf",
+          "bytes": 7936104,
+          "sha256": "63515eb0622d589a2f4062e8757c598b3da3bffd053f69abd181c210158ef10c",
+          "source": "https://github.com/notofonts/noto-cjk/blob/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/SubsetOTF/TC/NotoSerifTC-Regular.otf",
+          "git_blob": "abc153d74de8b1f0a84818dcab6cf8be647d8bc1",
+          "family": "Noto Serif TC",
+          "style": "Regular",
+          "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 20748,
+          "math": false
+        },
+        {
+          "name": "NotoSerifTC-Bold.otf",
+          "bytes": 8253304,
+          "sha256": "3ca2b3294ec84b795d0a45695e78e3612a44dce50f9fc776cd40206340a5768d",
+          "source": "https://github.com/notofonts/noto-cjk/blob/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/SubsetOTF/TC/NotoSerifTC-Bold.otf",
+          "git_blob": "9b9991c5707ec7920164af0beaaf299acc5c3491",
+          "family": "Noto Serif TC",
+          "style": "Bold",
+          "version": "Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 20748,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4301,
+          "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+          "source": "https://github.com/notofonts/noto-cjk/blob/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Serif/LICENSE",
+          "git_blob": "d952d62c065f3f35fb83a173496e90b21525aef3"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 124,
+          "sha256": "7c4aa7c0e6a9847a8ab36bd00fc4b19f9798d20ce457b05d9f8c861233571ce6"
+        }
+      ]
+    },
+    {
+      "id": "iansui",
+      "group": "hant",
+      "title": "芫荽",
+      "description": "筆畫像一筆一筆寫在方格紙上，可用在提問與旁註。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "Iansui-Regular.ttf",
+          "bytes": 9447424,
+          "sha256": "7f1aa62e9dcbf40d0ce41a5d3f1e5ea602e66c295778ac6fefb6b84d8ed08bd5",
+          "source": "https://github.com/ButTaiwan/iansui/blob/9d9a8e68bf1e138dd91e562eeff28d95bca33196/fonts/ttf/Iansui-Regular.ttf",
+          "git_blob": "3dcc17971252ea3c23f1eac4e6277e762f4566d0",
+          "family": "Iansui",
+          "style": "Regular",
+          "version": "Version 1.012",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 12666,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4387,
+          "sha256": "912ffe9248119b16385be59859bf709e0f221ca82a1bc89f5bac2a78ab0cb5ae",
+          "source": "https://github.com/ButTaiwan/iansui/blob/9d9a8e68bf1e138dd91e562eeff28d95bca33196/OFL.txt",
+          "git_blob": "a0ac83f276c6f47cba5c09fd96bd599bc175e399"
+        },
+        {
+          "name": "AUTHORS.txt",
+          "bytes": 445,
+          "sha256": "2b81d289f91bd0c87b8439408f4e80b37204985525e1490b89bec341b12f6d21",
+          "source": "https://github.com/ButTaiwan/iansui/blob/9d9a8e68bf1e138dd91e562eeff28d95bca33196/AUTHORS.txt",
+          "git_blob": "935d06be9d25603c99a926e82510e906a64d0ca4"
+        }
+      ]
+    },
+    {
+      "id": "huninn",
+      "group": "hant",
+      "title": "粉圓",
+      "description": "轉角圓潤，適合互動教材的按鈕與短標題。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "Huninn-Regular.ttf",
+          "bytes": 4683972,
+          "sha256": "1bd770a5ffc0c06723b567686f8b5db5abf9ab54227f3bbc4e6fd648f4698805",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/huninn/Huninn-Regular.ttf",
+          "git_blob": "431166640573180f0d67b9bcdb99c2c840332d0d",
+          "family": "Huninn",
+          "style": "Regular",
+          "version": "Version 1.003",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 11364,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4382,
+          "sha256": "d71824aeb09afc4c2cac01acab5c3db79796e927ba37be40d69fb62a412639b6",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/huninn/OFL.txt",
+          "git_blob": "a66147d6f439fc6562b0860a6c24fb0ab2410149"
+        }
+      ]
+    },
+    {
+      "id": "chenyu",
+      "group": "hant",
+      "title": "辰宇落雁 等寬版",
+      "description": "細筆手寫感，適合扉頁題字。字集較小，請先試字。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "ChenYuluoyan-Thin-Monospaced.ttf",
+          "bytes": 4515324,
+          "sha256": "d8ecd0598634c92f0b29f90aabef8f7916f17aef19b0350883ca7b46979a5373",
+          "source": "https://github.com/Chenyu-otf/chenyuluoyan_thin/blob/6e36815b0bec9f4f948298698d00b27a5f0b65c1/ChenYuluoyan-Thin-Monospaced.ttf",
+          "git_blob": "f83713ba1fa440903a011efa6b0c4f4bb639141b",
+          "family": "Chenyuluoyan",
+          "style": "Thin Monospaced",
+          "version": "Version 1.000",
+          "weight": 100,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 5166,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4506,
+          "sha256": "393732512d2658fa5841dfaad325e002ccb6755b9037a818500434c0a5c4a6d1",
+          "source": "https://github.com/Chenyu-otf/chenyuluoyan_thin/blob/6e36815b0bec9f4f948298698d00b27a5f0b65c1/license.txt",
+          "git_blob": "23a40dbecdc3ce1c191d9efc9f2bef5dd8843346"
+        }
+      ]
+    },
+    {
+      "id": "genwan",
+      "group": "hant",
+      "title": "源雲明體 TW",
+      "description": "筆畫末端柔和，適合章首頁與散文引句。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "GenWanMin2TW-R.otf",
+          "bytes": 22772928,
+          "sha256": "4c1cea221f35ccfd7c27e295238012d3b48e57d149b92b4eb7d71aeb25d798cf",
+          "source": "https://github.com/ButTaiwan/genwan-font/blob/25e718615173a3b51099ecc9a6bf4fa558c03fbc/otf/TW/GenWanMin2TW-R.otf",
+          "git_blob": "0020e73259547003f3a4f75b5c11ef62160b75b1",
+          "parts": [
+            "GenWanMin2TW-R.otf.001",
+            "GenWanMin2TW-R.otf.002"
+          ],
+          "family": "GenWanMin2 TW",
+          "style": "R",
+          "version": "Version 2.100;PS 2.1;hotconv 16.6.51;makeotf.lib2.5.65220 DEVELOPMENT",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 35349,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4464,
+          "sha256": "d84b652ca46586043946969a33c1dbf5a43028440825ae744a325965bec4c8fb",
+          "source": "https://github.com/ButTaiwan/genwan-font/blob/25e718615173a3b51099ecc9a6bf4fa558c03fbc/SIL_Open_Font_License_1.1.txt",
+          "git_blob": "1dfc6870a1d0f927fdec9b7e3190f61e9682f8cf"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 141,
+          "sha256": "c0ad2d71ccfbe57c1749745dcd4c31c25b0ef494d994bedae1a3e15b5be9c353"
+        }
+      ]
+    },
+    {
+      "id": "notosanstc",
+      "group": "hant",
+      "title": "Noto Sans TC",
+      "description": "筆畫清楚，表格、字幕與介面都好用。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "NotoSansTC-Regular.otf",
+          "bytes": 5683368,
+          "sha256": "5bab0cb3c1cf89dde07c4a95a4054b195afbcfe784d69d75c340780712237537",
+          "source": "https://github.com/notofonts/noto-cjk/blob/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+          "git_blob": "63c3422382411b4d132644794fd432c53faa2882",
+          "family": "Noto Sans TC",
+          "style": "Regular",
+          "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 20745,
+          "math": false
+        },
+        {
+          "name": "NotoSansTC-Bold.otf",
+          "bytes": 5839972,
+          "sha256": "55420b259eb119bf5f2a0aadba10cf9d736c12d64ab93e78546d69ef5f43558b",
+          "source": "https://github.com/notofonts/noto-cjk/blob/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/TC/NotoSansTC-Bold.otf",
+          "git_blob": "3a3f5ed878b786e5cea68d2c2b1c3496a22ab2c1",
+          "family": "Noto Sans TC",
+          "style": "Bold",
+          "version": "Version 2.004;hotconv 1.0.118;makeotfexe 2.5.65603",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 20745,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4301,
+          "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+          "source": "https://github.com/notofonts/noto-cjk/blob/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/LICENSE",
+          "git_blob": "d952d62c065f3f35fb83a173496e90b21525aef3"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 124,
+          "sha256": "1042a0290986923593f7130a6176be66f0b39bc67b5ec3a6b5ca0c5029634cce"
+        }
+      ]
+    },
+    {
+      "id": "lxgwwenkaitc",
+      "group": "hant",
+      "title": "霞鶩文楷 TC",
+      "description": "帶楷書筆意的印刷字，適合課文引言和閱讀小品。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "LXGWWenKaiTC-Regular.ttf",
+          "bytes": 13110528,
+          "sha256": "4fcc5aec11cbbf737b0cfab7b63796f7f280087a7a656b2f13342cd5e5318d95",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/lxgwwenkaitc/LXGWWenKaiTC-Regular.ttf",
+          "git_blob": "58d7e60237900ffed823f929e13d2b2686483aba",
+          "parts": [
+            "LXGWWenKaiTC-Regular.ttf.001",
+            "LXGWWenKaiTC-Regular.ttf.002"
+          ],
+          "family": "LXGW WenKai TC",
+          "style": "Regular",
+          "version": "Version 1.330",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 22401,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4390,
+          "sha256": "4fff27d35db0e22cd81d58da6f20e09f415cf354a3338e3cf1fc0eb9222c7174",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/lxgwwenkaitc/OFL.txt",
+          "git_blob": "4b0cd68dc387a714b67e4d652bb000c8e65ff0f9"
+        }
+      ]
+    },
+    {
+      "id": "naikai",
+      "group": "hant",
+      "title": "內海字體 Lite",
+      "description": "有手寫的停頓感，可用於圖解或便條。精簡版請先試字。",
+      "sample": "從一條線到無窮",
+      "faces": [
+        {
+          "name": "NaikaiFont-Regular-Lite.ttf",
+          "bytes": 4664452,
+          "sha256": "4e42aef5ab08f00bfcb5093205eda1d3e1da57c72ef3029fb1ae513050bfd402",
+          "source": "https://github.com/max32002/naikaifont/blob/7baa43a6adad4a82eab6fd27c9612b316f69d7c9/tw/NaikaiFont-Regular-Lite.ttf",
+          "git_blob": "a36927c9404b17cce4d8ad4f1786145606f8ed67",
+          "family": "NaikaiFont",
+          "style": "Regular-Lite",
+          "version": "Version 1.67",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 9674,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4302,
+          "sha256": "e564f06d018e7b95bc3594c96a17f1d41865af4038c375e7aa974dd69df38602",
+          "source": "https://github.com/max32002/naikaifont/blob/7baa43a6adad4a82eab6fd27c9612b316f69d7c9/SIL_Open_Font_License_1.1.txt",
+          "git_blob": "77b17316cf1e8ab216bd6743996dfc67cc86216a"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 176,
+          "sha256": "54ee45a2e3f5b3abdf4749099414cc174248c9d310c9317a38bfa32de0682e41"
+        }
+      ]
+    },
+    {
+      "id": "stixtwomath",
+      "group": "math",
+      "title": "STIX Two Math",
+      "description": "搭配 STIX Two Text，適合有大量符號的論文。",
+      "sample": "∫ ∇ ∂  ℝ ℂ  ∑ π √∞",
+      "faces": [
+        {
+          "name": "STIXTwoMath-Regular.ttf",
+          "bytes": 1517976,
+          "sha256": "562551b15b836e6e01d1b7350909baf3c8c8d83260c1190fbf4544333e6936de",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/stixtwomath/STIXTwoMath-Regular.ttf",
+          "git_blob": "351bfabef1444deb578b2e7c3257257962970f82",
+          "family": "STIX Two Math",
+          "style": "Regular",
+          "version": "Version 2.12 b168a",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 4605,
+          "math": true
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4519,
+          "sha256": "0c8825913b60d858aacdb33c4ca6660a7d64b0d6464702efbb19313f5765861a",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/stixtwomath/OFL.txt",
+          "git_blob": "11b7b8e8892a6ec8fbe709cc10fa7a12d53a4501"
+        }
+      ]
+    },
+    {
+      "id": "libertinusmath",
+      "group": "math",
+      "title": "Libertinus Math",
+      "description": "配 Libertinus Serif，讓定理和內文的筆畫接得起來。",
+      "sample": "∫ ∇ ∂  ℝ ℂ  ∑ π √∞",
+      "faces": [
+        {
+          "name": "LibertinusMath-Regular.otf",
+          "bytes": 588848,
+          "sha256": "ded714b0d3808af527438ed7a85f16933133f66a12104c4a83db4cc248888011",
+          "source": "https://github.com/typst/typst-dev-assets/blob/e26d7ca70f956ef3e8b329d3d766168ad0b006a5/files/fonts/LibertinusMath-Regular.otf",
+          "git_blob": "9f13e5fd620ff04c0a144e636b6b2f1b58cfaf57",
+          "family": "Libertinus Math",
+          "style": "Regular",
+          "version": "Version 7.051;RELEASE",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 3652,
+          "math": true
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4426,
+          "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+          "source": "https://github.com/alerque/libertinus/blob/9c31f8b436b8ea33dccffbca3972a88d5ff75b0f/OFL.txt",
+          "git_blob": "e85f1f4c4170ac4844ba066c87a714fa58224430"
+        }
+      ]
+    },
+    {
+      "id": "garamondmath",
+      "group": "math",
+      "title": "Garamond Math",
+      "description": "配 EB Garamond，古典斜體適合數學書的行內公式。",
+      "sample": "∫ ∇ ∂  ℝ ℂ  ∑ π √∞",
+      "faces": [
+        {
+          "name": "Garamond-Math.otf",
+          "bytes": 843812,
+          "sha256": "1896c61645c93b49149c99700f4f24b1800d2d071dfddc4316dc2d95740f36b4",
+          "source": "https://github.com/YuanshengZhao/Garamond-Math/blob/42b7c154422ae45e6f834654648da4ac467c656b/Garamond-Math.otf",
+          "git_blob": "a0a8705a23514e9fa74fc19ffaf58d30d61a106f",
+          "family": "Garamond-Math",
+          "style": "Regular",
+          "version": "Version 2019-08-16 ",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2537,
+          "math": true
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4302,
+          "sha256": "e055b9e0c26e38e7f6f8badc775ce8619f90921a81328cec304da5d36e8825d1",
+          "source": "https://github.com/YuanshengZhao/Garamond-Math/blob/42b7c154422ae45e6f834654648da4ac467c656b/LICENSE",
+          "git_blob": "f981f0a0e48569ac64577d976c03a2aa69f78b06"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 138,
+          "sha256": "f4abc94e125e9bd6c640a9ae956651dd4f65603b0805d3b2114227038bf36080"
+        }
+      ]
+    },
+    {
+      "id": "xitsmath",
+      "group": "math",
+      "title": "XITS Math",
+      "description": "有一般和粗體兩種，適合投影片中需要強調的公式。",
+      "sample": "∫ ∇ ∂  ℝ ℂ  ∑ π √∞",
+      "faces": [
+        {
+          "name": "XITSMath-Regular.otf",
+          "bytes": 548096,
+          "sha256": "3025792adb0b7072ace08bf5726d341de32f2254612ddec6dd98271a8dd29689",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/XITSMath-Regular.otf",
+          "git_blob": "854478662224163bbf60c9bd651826a105f4dda1",
+          "family": "XITS Math",
+          "style": "Regular",
+          "version": "Version 1.302 ",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 3562,
+          "math": true
+        },
+        {
+          "name": "XITSMath-Bold.otf",
+          "bytes": 250768,
+          "sha256": "ca2afae05beb0cfb3e8f006c1e4ff01d994c1a56c23c27e7e48bba381f6925d3",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/XITSMath-Bold.otf",
+          "git_blob": "6b18089286a695788576f8c2aa9cdbf3cd7f8fcf",
+          "family": "XITS Math",
+          "style": "Bold",
+          "version": "Version 1.302 ",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2360,
+          "math": true
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4998,
+          "sha256": "10c83acb7bf240c6e263906e0905c8e419f3483c89141e83243465c221d322ad",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/OFL.txt",
+          "git_blob": "b0d0f09f4669010cf1d30c1553257b4bfd676fa3"
+        }
+      ]
+    },
+    {
+      "id": "ibmplexmath",
+      "group": "math",
+      "title": "IBM Plex Math",
+      "description": "幾何感明顯，適合技術文件、圖表與講座投影片。",
+      "sample": "∫ ∇ ∂  ℝ ℂ  ∑ π √∞",
+      "faces": [
+        {
+          "name": "IBMPlexMath-Regular.otf",
+          "bytes": 747712,
+          "sha256": "55b36d7d83fe8d319c02bb0dc63749e12a96c910c3aab4e7aaa18b7c176e4d2a",
+          "source": "https://github.com/IBM/plex/blob/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-math/fonts/complete/otf/IBMPlexMath-Regular.otf",
+          "git_blob": "2eb97841ce355f924d03f313b096dd577d1c63ee",
+          "family": "IBM Plex Math",
+          "style": "Regular",
+          "version": "Version 1.000",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 4382,
+          "math": true
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4360,
+          "sha256": "91c25c350d3cac39da2736d74f7ba37ef648f5237a4e330a240615bc8d8c4360",
+          "source": "https://github.com/IBM/plex/blob/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-math/fonts/complete/otf/license.txt",
+          "git_blob": "f72f76504cd73cf2c00b140b2743c138320597b6"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 126,
+          "sha256": "dc46f8ebf793c679d2f352a6d58ca397f54720f895e2f99850a7e60ac24078a6"
+        }
+      ]
+    },
+    {
+      "id": "notosansmath",
+      "group": "math",
+      "title": "Noto Sans Math",
+      "description": "無襯線的公式字，適合搭配黑體做螢幕教材。",
+      "sample": "∫ ∇ ∂  ℝ ℂ  ∑ π √∞",
+      "faces": [
+        {
+          "name": "NotoSansMath-Regular.ttf",
+          "bytes": 1015396,
+          "sha256": "3f495fe933c06786e4d5f6d86b8ee70b6753a68ee3b9d87528726de0f6e2c47d",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/notosansmath/NotoSansMath-Regular.ttf",
+          "git_blob": "7e505c9bad286732f4d6daf0165e6b6cbbe57079",
+          "family": "Noto Sans Math",
+          "style": "Regular",
+          "version": "Version 3.000; ttfautohint (v1.8.4.7-5d5b)",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 3033,
+          "math": true
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4380,
+          "sha256": "403a95275b469061b7d4371c328e0ada3bc7d63328abe2e88aad5cd243b2fe21",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/notosansmath/OFL.txt",
+          "git_blob": "8d0233915288c80e1d1ca9e164a76bdcae2ddc45"
+        },
+        {
+          "name": "NOTICE.txt",
+          "bytes": 128,
+          "sha256": "558411526cc401c8443d2711c1b37413ca09e28bbae798faaa6cf84bc7e50322"
+        }
+      ]
+    },
+    {
+      "id": "libertinusserif",
+      "group": "serif",
+      "title": "Libertinus Serif",
+      "description": "六款靜態字型，方便在 LaTeX 分出正文、定理與證明。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "LibertinusSerif-Regular.ttf",
+          "bytes": 603444,
+          "sha256": "81ea17858245163742c9f5ddf19e9c54667ee5e026708556fb1bf5dce7f92fae",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/LibertinusSerif-Regular.ttf",
+          "git_blob": "3312de54add3209f9a590dd75a2209c1e4c61d9f",
+          "family": "Libertinus Serif",
+          "style": "Regular",
+          "version": "Version 7.051;RELEASE",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2382,
+          "math": false
+        },
+        {
+          "name": "LibertinusSerif-Italic.ttf",
+          "bytes": 605956,
+          "sha256": "c8d62202ff921968c491bbbd05f9794213e98e1317c8cbf5edc1d8043f4a21d6",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/LibertinusSerif-Italic.ttf",
+          "git_blob": "297dc416a758998fe30a5bf2a34e0586e2fe5d37",
+          "family": "Libertinus Serif",
+          "style": "Italic",
+          "version": "Version 7.051;RELEASE",
+          "weight": 400,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 2144,
+          "math": false
+        },
+        {
+          "name": "LibertinusSerif-SemiBold.ttf",
+          "bytes": 497840,
+          "sha256": "1f6d00f88c709b0babeaaf78fdc4da6c8d5ddb619d7799c5f6a1d7ae05576966",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/LibertinusSerif-SemiBold.ttf",
+          "git_blob": "53f96837212de4a3854dc41c315b55d09c676821",
+          "family": "Libertinus Serif",
+          "style": "SemiBold",
+          "version": "Version 7.051;RELEASE",
+          "weight": 600,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2125,
+          "math": false
+        },
+        {
+          "name": "LibertinusSerif-SemiBoldItalic.ttf",
+          "bytes": 616600,
+          "sha256": "24f97903c512561e8a2499ca755afa45db89721c15c7ff62f728f0a1530e334d",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/LibertinusSerif-SemiBoldItalic.ttf",
+          "git_blob": "e26c5b12d6555cd433cb3ca058cd6547efd2bad5",
+          "family": "Libertinus Serif",
+          "style": "SemiBold Italic",
+          "version": "Version 7.051;RELEASE",
+          "weight": 600,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 2110,
+          "math": false
+        },
+        {
+          "name": "LibertinusSerif-Bold.ttf",
+          "bytes": 510796,
+          "sha256": "dc5c00822f0d248256dbbe9fea8e68153e90c0dd7f95c906ed667b2ce053b415",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/LibertinusSerif-Bold.ttf",
+          "git_blob": "ff4cf80e7dc121856e00279d79d6a9ed45166f7e",
+          "family": "Libertinus Serif",
+          "style": "Bold",
+          "version": "Version 7.051;RELEASE",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2185,
+          "math": false
+        },
+        {
+          "name": "LibertinusSerif-BoldItalic.ttf",
+          "bytes": 506340,
+          "sha256": "8d7406b1e84e4ee1a658289139d16de75ee4380a2309dce2e4d68704b1d8cfe8",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/LibertinusSerif-BoldItalic.ttf",
+          "git_blob": "b3cd95de7fb53eebc4401dd677a8e661b5e26e49",
+          "family": "Libertinus Serif",
+          "style": "Bold Italic",
+          "version": "Version 7.051;RELEASE",
+          "weight": 700,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 1696,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4993,
+          "sha256": "543bbe3d066d7ee6b062b6911220355c72720dc16003e5086885d6f543a6f376",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusserif/OFL.txt",
+          "git_blob": "7eed4a8a23816aa34fb7a08f9d382b4dcab316fb"
+        },
+        {
+          "name": "Libertinus-OFL.txt",
+          "bytes": 4426,
+          "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+          "source": "https://github.com/alerque/libertinus/blob/9c31f8b436b8ea33dccffbca3972a88d5ff75b0f/OFL.txt",
+          "git_blob": "e85f1f4c4170ac4844ba066c87a714fa58224430"
+        }
+      ]
+    },
+    {
+      "id": "stixtwotext",
+      "group": "serif",
+      "title": "STIX Two Text",
+      "description": "小字仍有清晰的字腔，搭配同系數學字體排論文。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "STIXTwoText[wght].ttf",
+          "bytes": 418956,
+          "sha256": "7962b8b7811e6a896c9a91a0bccbb5241047770eb24d4997c5cb5fe21d5c0df2",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/stixtwotext/STIXTwoText%5Bwght%5D.ttf",
+          "git_blob": "65db142942c21dd5c8267798615a36de858c99e1",
+          "family": "STIX Two Text",
+          "style": "Regular",
+          "version": "Version 2.13 b171",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              700.0
+            ]
+          },
+          "unicode_count": 1281,
+          "math": false
+        },
+        {
+          "name": "STIXTwoText-Italic[wght].ttf",
+          "bytes": 454368,
+          "sha256": "88c0e2e316eaff56eddc9e51e4850317e2a1e490bbf758b2dec4793aedba9c74",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/stixtwotext/STIXTwoText-Italic%5Bwght%5D.ttf",
+          "git_blob": "f7b444d116d5f00e678abb9f0b2e480869a31718",
+          "family": "STIX Two Text",
+          "style": "Italic",
+          "version": "Version 2.13 b171",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              700.0
+            ]
+          },
+          "unicode_count": 1281,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4520,
+          "sha256": "62c0967a997b9691326d35b1f90baf085a557327b711618bc4161325ce1bb1b2",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/stixtwotext/OFL.txt",
+          "git_blob": "4190bc7de7812f55886f062ce7cbf58f6d667796"
+        }
+      ]
+    },
+    {
+      "id": "ebgaramond",
+      "group": "serif",
+      "title": "EB Garamond",
+      "description": "古典的斜體和收筆，適合人文氣息較重的書稿。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "EBGaramond[wght].ttf",
+          "bytes": 851176,
+          "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ebgaramond/EBGaramond%5Bwght%5D.ttf",
+          "git_blob": "52d34b86ec20977f222ce37e8158e6b3002c0a31",
+          "family": "EB Garamond",
+          "style": "Regular",
+          "version": "Version 1.003",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 2091,
+          "math": false
+        },
+        {
+          "name": "EBGaramond-Italic[wght].ttf",
+          "bytes": 754468,
+          "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ebgaramond/EBGaramond-Italic%5Bwght%5D.ttf",
+          "git_blob": "f9ad996001c8ee72fd43b4b8e67c8924b7f615b1",
+          "family": "EB Garamond",
+          "style": "Italic",
+          "version": "Version 1.003",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 1972,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4398,
+          "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ebgaramond/OFL.txt",
+          "git_blob": "c1ec5e1818415eab6f8fca95a230af477d64eb61"
+        }
+      ]
+    },
+    {
+      "id": "literata",
+      "group": "serif",
+      "title": "Literata",
+      "description": "適合平板長文閱讀，標題與小字可分開調整。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "Literata[opsz,wght].ttf",
+          "bytes": 955132,
+          "sha256": "b41138c9373112f32abb589cc22e8674b06ed4048b0c513be922bdd26f274440",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/literata/Literata%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "0a81b4984a4a4eb101e0ddc28babc85bb137efef",
+          "family": "Literata",
+          "style": "Regular",
+          "version": "Version 3.103;gftools[0.9.29]",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "opsz": [
+              7.0,
+              12.0,
+              72.0
+            ],
+            "wght": [
+              200.0,
+              400.0,
+              900.0
+            ]
+          },
+          "unicode_count": 1163,
+          "math": false
+        },
+        {
+          "name": "Literata-Italic[opsz,wght].ttf",
+          "bytes": 902728,
+          "sha256": "d483dfaeba9cbf4ce71d32a52ee65df82f7e35b15fff8d1011cdb242d1fcd465",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/literata/Literata-Italic%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "8690209cd1bb4d9be1c1a0e976ee2f740c94093b",
+          "family": "Literata",
+          "style": "Italic",
+          "version": "Version 3.103;gftools[0.9.29]",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "opsz": [
+              7.0,
+              12.0,
+              72.0
+            ],
+            "wght": [
+              200.0,
+              400.0,
+              900.0
+            ]
+          },
+          "unicode_count": 1163,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4389,
+          "sha256": "8742963604cd89dc81437811a850018fc03b2bfad686d7422c8235967c87614e",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/literata/OFL.txt",
+          "git_blob": "9d3b4e3b1e9068fbda799f57833ff831d05cc271"
+        }
+      ]
+    },
+    {
+      "id": "lora",
+      "group": "serif",
+      "title": "Lora",
+      "description": "筆鋒帶有書寫感，適合短文、引言或專欄。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "Lora[wght].ttf",
+          "bytes": 212196,
+          "sha256": "822a6621ccbe8d97d20ac88c1c41f5615c9c2c202eaa75f272cd452aac6475a7",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/lora/Lora%5Bwght%5D.ttf",
+          "git_blob": "ee1914c3746140523de2940d267ec2215bd85d5b",
+          "family": "Lora",
+          "style": "Regular",
+          "version": "Version 3.008",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              700.0
+            ]
+          },
+          "unicode_count": 778,
+          "math": false
+        },
+        {
+          "name": "Lora-Italic[wght].ttf",
+          "bytes": 221232,
+          "sha256": "22d8d8854b53807aa664ca34f2031a9ed57a1d0dea296b8b96cdd3aad937a2b3",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/lora/Lora-Italic%5Bwght%5D.ttf",
+          "git_blob": "e973ccf7e5c69a831090c729a0dc2c592f42f4cc",
+          "family": "Lora",
+          "style": "Italic",
+          "version": "Version 3.008",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              700.0
+            ]
+          },
+          "unicode_count": 778,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4423,
+          "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/lora/OFL.txt",
+          "git_blob": "d0ce7fe062e60eaa92c4af3ee1bebe81c5141b4e"
+        }
+      ]
+    },
+    {
+      "id": "sourceserif4",
+      "group": "serif",
+      "title": "Source Serif 4",
+      "description": "粗細和光學尺寸都能調，適合層級多的長篇文章。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "SourceSerif4[opsz,wght].ttf",
+          "bytes": 1209508,
+          "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/sourceserif4/SourceSerif4%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "40bbb58cb58e893ad0470f0bb291e096c73d3554",
+          "family": "Source Serif 4",
+          "style": "Regular",
+          "version": "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              200.0,
+              400.0,
+              900.0
+            ],
+            "opsz": [
+              8.0,
+              20.0,
+              60.0
+            ]
+          },
+          "unicode_count": 918,
+          "math": false
+        },
+        {
+          "name": "SourceSerif4-Italic[opsz,wght].ttf",
+          "bytes": 855432,
+          "sha256": "15fbc7e4679489a501998c3669272637a6646388ef7e4bd77eebb5bf967a1f42",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/sourceserif4/SourceSerif4-Italic%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "ccb969aa6847e1169ff9c8c8bdc28daff6966861",
+          "family": "Source Serif 4",
+          "style": "Italic",
+          "version": "Version 4.004;hotconv 1.0.116;makeotfexe 2.5.65601",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              200.0,
+              400.0,
+              900.0
+            ],
+            "opsz": [
+              8.0,
+              20.0,
+              60.0
+            ]
+          },
+          "unicode_count": 918,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4400,
+          "sha256": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/sourceserif4/OFL.txt",
+          "git_blob": "318074ec9d43c936a56ee1dae92999f4df073ce8"
+        }
+      ]
+    },
+    {
+      "id": "xits",
+      "group": "serif",
+      "title": "XITS",
+      "description": "字面緊湊，搭配 XITS Math 可排雙欄技術文件。",
+      "sample": "On the infinite",
+      "faces": [
+        {
+          "name": "XITS-Regular.otf",
+          "bytes": 270632,
+          "sha256": "9cd5e6b9bac7647cc714c17d7c9e2e5087f8551cf1bec48a8e753172dbc641b8",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/XITS-Regular.otf",
+          "git_blob": "d475df0dd8e7f5eb90db0c54fc5f23e2a48be0a0",
+          "family": "XITS",
+          "style": "Regular",
+          "version": "Version 1.302 ",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2310,
+          "math": false
+        },
+        {
+          "name": "XITS-Italic.otf",
+          "bytes": 116744,
+          "sha256": "c917a8c25a1ee196fff88e6e95fa82f1a18a758563b04dd68bc13acbbe98dc17",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/XITS-Italic.otf",
+          "git_blob": "899fba8bc689c5db9b32322ab75408d93194f592",
+          "family": "XITS",
+          "style": "Italic",
+          "version": "Version 1.302 ",
+          "weight": 400,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 863,
+          "math": false
+        },
+        {
+          "name": "XITS-Bold.otf",
+          "bytes": 154292,
+          "sha256": "6076d16614af00f81163b6a5886811bbb2db6dee8ee81827212c8029042693de",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/XITS-Bold.otf",
+          "git_blob": "5f3bbde4065549b4250c0ee5da834796b070080a",
+          "family": "XITS",
+          "style": "Bold",
+          "version": "Version 1.302 ",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 1424,
+          "math": false
+        },
+        {
+          "name": "XITS-BoldItalic.otf",
+          "bytes": 112820,
+          "sha256": "fde9c2628b3cd960fc3b068d4ee491801b64b54f4cdb31921e8b380ccea36018",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/XITS-BoldItalic.otf",
+          "git_blob": "c498b5d26125e65e9eb8e552d6b31926f51886f9",
+          "family": "XITS",
+          "style": "Bold Italic",
+          "version": "Version 1.302 ",
+          "weight": 700,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 841,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4998,
+          "sha256": "10c83acb7bf240c6e263906e0905c8e419f3483c89141e83243465c221d322ad",
+          "source": "https://github.com/aliftype/xits/blob/e2c551983514dfb5e95cf5e6e5754ba9bae4a367/OFL.txt",
+          "git_blob": "b0d0f09f4669010cf1d30c1553257b4bfd676fa3"
+        }
+      ]
+    },
+    {
+      "id": "inter",
+      "group": "sans",
+      "title": "Inter",
+      "description": "中小尺寸清晰，適合按鈕、選單和數據表格。",
+      "sample": "Form & Function",
+      "faces": [
+        {
+          "name": "Inter[opsz,wght].ttf",
+          "bytes": 876576,
+          "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "047c92f6e2212473dc436020afed689527076d44",
+          "family": "Inter",
+          "style": "Regular",
+          "version": "Version 4.001;git-66647c0bb",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "opsz": [
+              14.0,
+              14.0,
+              32.0
+            ],
+            "wght": [
+              100.0,
+              400.0,
+              900.0
+            ]
+          },
+          "unicode_count": 2849,
+          "math": false
+        },
+        {
+          "name": "Inter-Italic[opsz,wght].ttf",
+          "bytes": 906596,
+          "sha256": "acd98e64795781b2058f07b18475e0ecee2a0fe2b42a49e2f9e37d0d6bf66ce6",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/inter/Inter-Italic%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "c177578428248f08eedcc60e292acc6f414c2167",
+          "family": "Inter",
+          "style": "Italic",
+          "version": "Version 4.001;git-66647c0bb",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "opsz": [
+              14.0,
+              14.0,
+              32.0
+            ],
+            "wght": [
+              100.0,
+              400.0,
+              900.0
+            ]
+          },
+          "unicode_count": 2813,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4377,
+          "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/inter/OFL.txt",
+          "git_blob": "21f6aff961064c2e429f570995e446bcdd555422"
+        }
+      ]
+    },
+    {
+      "id": "spacegrotesk",
+      "group": "sans",
+      "title": "Space Grotesk",
+      "description": "筆畫切角鮮明，可用於科普影片和互動圖說。",
+      "sample": "Form & Function",
+      "faces": [
+        {
+          "name": "SpaceGrotesk[wght].ttf",
+          "bytes": 136676,
+          "sha256": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf",
+          "git_blob": "a1b2e6c26093066510a31147e7aec9abdc8d6c5e",
+          "family": "Space Grotesk",
+          "style": "Light",
+          "version": "Version 2.000",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              300.0,
+              300.0,
+              700.0
+            ]
+          },
+          "unicode_count": 735,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4495,
+          "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacegrotesk/OFL.txt",
+          "git_blob": "cb512b9af44ff61e75e1aad387b7424cdfab36a3"
+        }
+      ]
+    },
+    {
+      "id": "manrope",
+      "group": "sans",
+      "title": "Manrope",
+      "description": "幾何結構簡潔，適合簡報標題與網站導覽。",
+      "sample": "Form & Function",
+      "faces": [
+        {
+          "name": "Manrope[wght].ttf",
+          "bytes": 164700,
+          "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/manrope/Manrope%5Bwght%5D.ttf",
+          "git_blob": "75274da58537d6123b14f2cd0c355ad4681fc2b3",
+          "family": "Manrope",
+          "style": "ExtraLight",
+          "version": "Version 4.505",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              200.0,
+              200.0,
+              800.0
+            ]
+          },
+          "unicode_count": 678,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4387,
+          "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/manrope/OFL.txt",
+          "git_blob": "e271172a9ed0cddc895aabb6509f1c7d880b492d"
+        }
+      ]
+    },
+    {
+      "id": "nunito",
+      "group": "sans",
+      "title": "Nunito",
+      "description": "圓頭筆畫親切，搭配粉圓做雙語教學介面。",
+      "sample": "Form & Function",
+      "faces": [
+        {
+          "name": "Nunito[wght].ttf",
+          "bytes": 276932,
+          "sha256": "bb55a5ca5c2042335b3991af27c4d0705d0ef41cac6164ac737fd8f2a1e85207",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/nunito/Nunito%5Bwght%5D.ttf",
+          "git_blob": "2ec1f4b0676c83ef33049db87b311171699e9192",
+          "family": "Nunito",
+          "style": "ExtraLight",
+          "version": "Version 3.602",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              200.0,
+              200.0,
+              1000.0
+            ]
+          },
+          "unicode_count": 938,
+          "math": false
+        },
+        {
+          "name": "Nunito-Italic[wght].ttf",
+          "bytes": 281832,
+          "sha256": "b520cc871868b0acfca1beda875df7f4a44ebce914f8a89f83977fc9c09529c8",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/nunito/Nunito-Italic%5Bwght%5D.ttf",
+          "git_blob": "e63b7a6b390495bfe2ec827b723b51679022b61e",
+          "family": "Nunito",
+          "style": "ExtraLight Italic",
+          "version": "Version 3.602",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              200.0,
+              200.0,
+              1000.0
+            ]
+          },
+          "unicode_count": 938,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4385,
+          "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/nunito/OFL.txt",
+          "git_blob": "c8210f08ca3cece05b4f7baa428afe8e1abe3293"
+        }
+      ]
+    },
+    {
+      "id": "atkinsonhyperlegiblenext",
+      "group": "sans",
+      "title": "Atkinson Hyperlegible Next",
+      "description": "容易辨別 I、l、1 與 O、0，適合題號和操作指引。",
+      "sample": "Illusion 01 · OIl",
+      "faces": [
+        {
+          "name": "AtkinsonHyperlegibleNext[wght].ttf",
+          "bytes": 114552,
+          "sha256": "5a455d1cfa099b601ab70751bb9673e8fe1854dc4500c80e1a220d0d75e31745",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/atkinsonhyperlegiblenext/AtkinsonHyperlegibleNext%5Bwght%5D.ttf",
+          "git_blob": "92a357554bdcca62a7e80d5e3724bf4eb8932e5e",
+          "family": "Atkinson Hyperlegible Next",
+          "style": "Regular",
+          "version": "Version 2.001",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              200.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 362,
+          "math": false
+        },
+        {
+          "name": "AtkinsonHyperlegibleNext-Italic[wght].ttf",
+          "bytes": 123916,
+          "sha256": "ce9cffed32742ad2d9238c561a93220385e5934cdc02b8eb4097a50efa957dc6",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/atkinsonhyperlegiblenext/AtkinsonHyperlegibleNext-Italic%5Bwght%5D.ttf",
+          "git_blob": "a21e13bcbacc0a33e536bc107973cc458e85ef54",
+          "family": "Atkinson Hyperlegible Next",
+          "style": "Italic",
+          "version": "Version 2.001",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              200.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 362,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4431,
+          "sha256": "aca6a428580965d2297d1b718042dd427c2a9443ece3b0d02d758e161e0c4030",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/atkinsonhyperlegiblenext/OFL.txt",
+          "git_blob": "88955733b80000358ef3e5521f3369b276e066a9"
+        }
+      ]
+    },
+    {
+      "id": "libertinussans",
+      "group": "sans",
+      "title": "Libertinus Sans",
+      "description": "與同系襯線字搭配，用在例題標籤與圖說。",
+      "sample": "Form & Function",
+      "faces": [
+        {
+          "name": "LibertinusSans-Regular.ttf",
+          "bytes": 460756,
+          "sha256": "2d261d21add710a08b2ffbd89072d7fd2f29a19582e872da4b8f8f6d622cd78b",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinussans/LibertinusSans-Regular.ttf",
+          "git_blob": "da3a38f0c695a501d33876d6982433f16dd398bd",
+          "family": "Libertinus Sans",
+          "style": "Regular",
+          "version": "Version 7.051;RELEASE",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2143,
+          "math": false
+        },
+        {
+          "name": "LibertinusSans-Italic.ttf",
+          "bytes": 631960,
+          "sha256": "44527ec77f40df4a9f5b306ca4db46d973ddf90929e7e875f8dde0084754ef38",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinussans/LibertinusSans-Italic.ttf",
+          "git_blob": "b6d44b5c5d3025e058732fd66831d0a5bbd5c023",
+          "family": "Libertinus Sans",
+          "style": "Italic",
+          "version": "Version 7.051;RELEASE",
+          "weight": 400,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 2182,
+          "math": false
+        },
+        {
+          "name": "LibertinusSans-Bold.ttf",
+          "bytes": 489576,
+          "sha256": "92e1e56b0d949241c400e3bca9a772a5318d3b49de7c5f7ccff0413d1a4cc339",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinussans/LibertinusSans-Bold.ttf",
+          "git_blob": "8fa26e99d2ee7ecead694f309e8421cc9e959153",
+          "family": "Libertinus Sans",
+          "style": "Bold",
+          "version": "Version 7.051;RELEASE",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 2214,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4399,
+          "sha256": "229c8ecbad9dd2407784a35b396c2f1f186662a3c0c69add913a5cdbf3882e78",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinussans/OFL.txt",
+          "git_blob": "ff98ae1e07586c834ff437382f3905716c849fe9"
+        },
+        {
+          "name": "Libertinus-OFL.txt",
+          "bytes": 4426,
+          "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+          "source": "https://github.com/alerque/libertinus/blob/9c31f8b436b8ea33dccffbca3972a88d5ff75b0f/OFL.txt",
+          "git_blob": "e85f1f4c4170ac4844ba066c87a714fa58224430"
+        }
+      ]
+    },
+    {
+      "id": "fraunces",
+      "group": "display",
+      "title": "Fraunces",
+      "description": "粗細、軟硬與字形變化都能調，適合封面大字。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "Fraunces[SOFT,WONK,opsz,wght].ttf",
+          "bytes": 360440,
+          "sha256": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/fraunces/Fraunces%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf",
+          "git_blob": "8210f9488d3c732359a9292dd09aca3f2bae830e",
+          "family": "Fraunces",
+          "style": "Black",
+          "version": "Version 1.000;[b76b70a41]",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "opsz": [
+              9.0,
+              9.0,
+              144.0
+            ],
+            "wght": [
+              100.0,
+              900.0,
+              900.0
+            ],
+            "SOFT": [
+              0.0,
+              0.0,
+              100.0
+            ],
+            "WONK": [
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "unicode_count": 624,
+          "math": false
+        },
+        {
+          "name": "Fraunces-Italic[SOFT,WONK,opsz,wght].ttf",
+          "bytes": 414904,
+          "sha256": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/fraunces/Fraunces-Italic%5BSOFT%2CWONK%2Copsz%2Cwght%5D.ttf",
+          "git_blob": "2ddf59a11b89a3d6b2816ea6ae7965026c08143a",
+          "family": "Fraunces",
+          "style": "Black Italic",
+          "version": "Version 1.000;[b76b70a41]",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "opsz": [
+              9.0,
+              9.0,
+              144.0
+            ],
+            "wght": [
+              100.0,
+              900.0,
+              900.0
+            ],
+            "SOFT": [
+              0.0,
+              0.0,
+              100.0
+            ],
+            "WONK": [
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          "unicode_count": 624,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4391,
+          "sha256": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/fraunces/OFL.txt",
+          "git_blob": "22fa7ce5733434d0c634f6e55116f410858e938c"
+        }
+      ]
+    },
+    {
+      "id": "bodonimoda",
+      "group": "display",
+      "title": "Bodoni Moda",
+      "description": "粗細對比強，留足空白，適合大尺寸書名。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "BodoniModa[opsz,wght].ttf",
+          "bytes": 162104,
+          "sha256": "550f5e34ee0a828d7941b1fe9bc58b34e5260d3f33a61532e6d0a0114e79a5cf",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/bodonimoda/BodoniModa%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "c5d582f8003ae692761dd8e9ce69de23cb9fea53",
+          "family": "Bodoni Moda",
+          "style": "Regular",
+          "version": "Version 2.005",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              900.0
+            ],
+            "opsz": [
+              6.0,
+              11.0,
+              96.0
+            ]
+          },
+          "unicode_count": 428,
+          "math": false
+        },
+        {
+          "name": "BodoniModa-Italic[opsz,wght].ttf",
+          "bytes": 176300,
+          "sha256": "dfff1619f8f6871c6372f8855b67211f9a73b4e93d45aca868cd8f46a48622de",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/bodonimoda/BodoniModa-Italic%5Bopsz%2Cwght%5D.ttf",
+          "git_blob": "174375b9265ac430071f6f1f20de8dbe088c61c1",
+          "family": "Bodoni Moda",
+          "style": "Italic",
+          "version": "Version 2.005",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              900.0
+            ],
+            "opsz": [
+              6.0,
+              11.0,
+              96.0
+            ]
+          },
+          "unicode_count": 428,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4400,
+          "sha256": "931dfe2e0cd3c9443295f5c1d754b8a8403bf060df50c1d5900267ade83d0046",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/bodonimoda/OFL.txt",
+          "git_blob": "973cec73f0874f3b7821a44ff43e4a4c88e44844"
+        }
+      ]
+    },
+    {
+      "id": "cormorantgaramond",
+      "group": "display",
+      "title": "Cormorant Garamond",
+      "description": "修長的襯線字，適合卷名、章名與扉頁。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "CormorantGaramond[wght].ttf",
+          "bytes": 1195560,
+          "sha256": "b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf",
+          "git_blob": "d992a83ce525c330fad3a19087746bcb2dc038ee",
+          "family": "Cormorant Garamond",
+          "style": "Light",
+          "version": "Version 4.001",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              300.0,
+              300.0,
+              700.0
+            ]
+          },
+          "unicode_count": 974,
+          "math": false
+        },
+        {
+          "name": "CormorantGaramond-Italic[wght].ttf",
+          "bytes": 715644,
+          "sha256": "0f48ea6abb2084537854f7174c470991a463b13036309e3b50a81511611c530d",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/cormorantgaramond/CormorantGaramond-Italic%5Bwght%5D.ttf",
+          "git_blob": "0d914e7663b7a1429d06ec60a5c5bb026031a2ef",
+          "family": "Cormorant Garamond",
+          "style": "Light Italic",
+          "version": "Version 4.001",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              300.0,
+              300.0,
+              700.0
+            ]
+          },
+          "unicode_count": 979,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4387,
+          "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/cormorantgaramond/OFL.txt",
+          "git_blob": "507d70f4565352dbfcf2dfc9b42eb092b57c0be8"
+        }
+      ]
+    },
+    {
+      "id": "syne",
+      "group": "display",
+      "title": "Syne",
+      "description": "粗體橫向舒展，可用於展覽海報與片頭。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "Syne[wght].ttf",
+          "bytes": 146980,
+          "sha256": "ce5ac77142a65cab2248a1a2ebb740b1d4d9c20b52488877d3ff664d1356104a",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/syne/Syne%5Bwght%5D.ttf",
+          "git_blob": "af1814d0f4d9d4302b57c9b0f5aab4c85847479a",
+          "family": "Syne",
+          "style": "Regular",
+          "version": "Version 2.200",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 470,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4402,
+          "sha256": "cc43cdce6f91c57989af8459341c276655e34224e954fa69c2ad700831a742d8",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/syne/OFL.txt",
+          "git_blob": "f410e51ceb99dcbf9fb3048c09a525243001b542"
+        }
+      ]
+    },
+    {
+      "id": "archivoblack",
+      "group": "display",
+      "title": "Archivo Black",
+      "description": "筆畫厚重，適合影片縮圖與短標。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "ArchivoBlack-Regular.ttf",
+          "bytes": 90988,
+          "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/archivoblack/ArchivoBlack-Regular.ttf",
+          "git_blob": "82d07de3b84ed4428f6a302b70f4b555148dfeb0",
+          "family": "Archivo Black",
+          "style": "Regular",
+          "version": "Version 1.006",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 423,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4492,
+          "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/archivoblack/OFL.txt",
+          "git_blob": "8894736938f94c6c7a81f27501f26151c412fcbc"
+        }
+      ]
+    },
+    {
+      "id": "bebasneue",
+      "group": "display",
+      "title": "Bebas Neue",
+      "description": "窄身大寫字，適合章節編號和直式海報。",
+      "sample": "CHAPTER  07",
+      "faces": [
+        {
+          "name": "BebasNeue-Regular.ttf",
+          "bytes": 61400,
+          "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/bebasneue/BebasNeue-Regular.ttf",
+          "git_blob": "c328c6e08b20a20a1de47d823e007ee73812a438",
+          "family": "Bebas Neue",
+          "style": "Regular",
+          "version": "Version 2.000",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 461,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4337,
+          "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/bebasneue/OFL.txt",
+          "git_blob": "da9571488f44176ef90d7f10c0f402c8be74db67"
+        }
+      ]
+    },
+    {
+      "id": "dmserifdisplay",
+      "group": "display",
+      "title": "DM Serif Display",
+      "description": "有醒目的襯線與飽滿弧線，適合專欄標題。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "DMSerifDisplay-Regular.ttf",
+          "bytes": 76580,
+          "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf",
+          "git_blob": "bc5ed0cea657f264ea9c2a11a54da62ed619c5da",
+          "family": "DM Serif Display",
+          "style": "Regular",
+          "version": "Version 5.200; ttfautohint (v1.8.3)",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 333,
+          "math": false
+        },
+        {
+          "name": "DMSerifDisplay-Italic.ttf",
+          "bytes": 71208,
+          "sha256": "df74c0ac387baeaeb0fe4f2324e1668e6a3ed8c09cd9796fe162c71753e19e45",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf",
+          "git_blob": "5369414a2df59bf462a88aa0f04a81ff18f1eb80",
+          "family": "DM Serif Display",
+          "style": "Italic",
+          "version": "Version 5.200; ttfautohint (v1.8.3)",
+          "weight": 400,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 336,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4605,
+          "sha256": "a3e5cdd67d4571dd0a24fcc968de0efde7ae97ef752daf0906e4767619dd7231",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/dmserifdisplay/OFL.txt",
+          "git_blob": "be384f0ec9b54c6fed236106d3f6dfa029780b1b"
+        }
+      ]
+    },
+    {
+      "id": "caprasimo",
+      "group": "display",
+      "title": "Caprasimo",
+      "description": "字面厚實又帶弧度，適合活潑的活動標題。",
+      "sample": "The Art of Proof",
+      "faces": [
+        {
+          "name": "Caprasimo-Regular.ttf",
+          "bytes": 41660,
+          "sha256": "786ab84ee787d40df55be78cb4361e485a1c6687195cbcccf3538cb5e46ced90",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/caprasimo/Caprasimo-Regular.ttf",
+          "git_blob": "39e7c43d453be4df2bcf5b6ac7f0f6ddf9a9926a",
+          "family": "Caprasimo",
+          "style": "Regular",
+          "version": "Version 1.001",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 248,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4403,
+          "sha256": "755d165efdbad1ad4a7840aa1f2484b0111627993e162bdcfb25fb2c277db955",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/caprasimo/OFL.txt",
+          "git_blob": "eec5a378d96fece3da02b1f3d8c0b91156489ec7"
+        }
+      ]
+    },
+    {
+      "id": "jetbrainsmono",
+      "group": "mono",
+      "title": "JetBrains Mono",
+      "description": "程式連字與分明的數字，適合編輯器和演算法。",
+      "sample": "f(x) => x ** 2",
+      "faces": [
+        {
+          "name": "JetBrainsMono[wght].ttf",
+          "bytes": 187208,
+          "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf",
+          "git_blob": "aa310be8b717fe3774f9444dd89d5f4101cc6d10",
+          "family": "JetBrains Mono",
+          "style": "Regular",
+          "version": "Version 2.211",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              100.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 976,
+          "math": false
+        },
+        {
+          "name": "JetBrainsMono-Italic[wght].ttf",
+          "bytes": 191556,
+          "sha256": "85ae2a5cd3f56baf1ce1c21a851322c58e3d8fbe8e8ad4a4d090a820dd7fe558",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/jetbrainsmono/JetBrainsMono-Italic%5Bwght%5D.ttf",
+          "git_blob": "5210f7350c95eef62d53de85b5953f4d5ff022ec",
+          "family": "JetBrains Mono",
+          "style": "Italic",
+          "version": "Version 2.211",
+          "weight": 400,
+          "italic": true,
+          "axes": {
+            "wght": [
+              100.0,
+              400.0,
+              800.0
+            ]
+          },
+          "unicode_count": 976,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4399,
+          "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/jetbrainsmono/OFL.txt",
+          "git_blob": "821a3dac22aff15a1f1c9689a1d79c45bb58ca39"
+        }
+      ]
+    },
+    {
+      "id": "ibmplexmono",
+      "group": "mono",
+      "title": "IBM Plex Mono",
+      "description": "規整的字寬，適合程式區塊、終端輸出與表格。",
+      "sample": "f(x) => x ** 2",
+      "faces": [
+        {
+          "name": "IBMPlexMono-Regular.ttf",
+          "bytes": 135580,
+          "sha256": "6a3412f058c7d8dfd9170c41e85ade48e5156ecb89356110ca57a0a27734af46",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ibmplexmono/IBMPlexMono-Regular.ttf",
+          "git_blob": "0c9770d5183ba60dc4350d3e011b782a320761ae",
+          "family": "IBM Plex Mono",
+          "style": "Regular",
+          "version": "Version 2.3",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 930,
+          "math": false
+        },
+        {
+          "name": "IBMPlexMono-Italic.ttf",
+          "bytes": 143920,
+          "sha256": "3362fc791b0652193328b862c1c5f23a789bc7288b1617fa63302f88689a2a34",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ibmplexmono/IBMPlexMono-Italic.ttf",
+          "git_blob": "d7f69134614ebdcaa10ebd36b0be1a44a035e157",
+          "family": "IBM Plex Mono",
+          "style": "Italic",
+          "version": "Version 2.3",
+          "weight": 400,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 930,
+          "math": false
+        },
+        {
+          "name": "IBMPlexMono-Bold.ttf",
+          "bytes": 137784,
+          "sha256": "ac27abd6450a64dd94467580a02fe6235156d5b92f2926ebbc8e7489df64e0be",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ibmplexmono/IBMPlexMono-Bold.ttf",
+          "git_blob": "17b406d221e7f27179344707bd543fb8470728ac",
+          "family": "IBM Plex Mono",
+          "style": "Bold",
+          "version": "Version 2.3",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 930,
+          "math": false
+        },
+        {
+          "name": "IBMPlexMono-BoldItalic.ttf",
+          "bytes": 144512,
+          "sha256": "af4e05a761e98c1adf064c48a6352c9bec1a6ad70982cd2a544149323391f98e",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ibmplexmono/IBMPlexMono-BoldItalic.ttf",
+          "git_blob": "f0291778c969fca0c255fe7e06c90eb97b34770d",
+          "family": "IBM Plex Mono",
+          "style": "Bold Italic",
+          "version": "Version 2.3",
+          "weight": 700,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 930,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4456,
+          "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/ibmplexmono/OFL.txt",
+          "git_blob": "c35c4c618fab33da8695177b3a6cefe0810b7b28"
+        }
+      ]
+    },
+    {
+      "id": "spacemono",
+      "group": "mono",
+      "title": "Space Mono",
+      "description": "辨識度高的等寬字，適合海報日期和編號。",
+      "sample": "f(x) => x ** 2",
+      "faces": [
+        {
+          "name": "SpaceMono-Regular.ttf",
+          "bytes": 99356,
+          "sha256": "95837e182baeeada83368f7748db28357f0a1b75c6b84ff7065b5edf933c8e18",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacemono/SpaceMono-Regular.ttf",
+          "git_blob": "1cfa3653dc8ddb7aa9f4ef1c9c581e9516137e6e",
+          "family": "Space Mono",
+          "style": "Regular",
+          "version": "Version 1.003; ttfautohint (v1.8.4.7-5d5b)",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 624,
+          "math": false
+        },
+        {
+          "name": "SpaceMono-Italic.ttf",
+          "bytes": 121396,
+          "sha256": "eca264c8690a91fe837d19a6badf2d88961610c4c8aafcb196526192a9f258c5",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacemono/SpaceMono-Italic.ttf",
+          "git_blob": "9bca1029bf05a1912b7b7732567b54a186e1cdaa",
+          "family": "Space Mono",
+          "style": "Italic",
+          "version": "Version 1.003; ttfautohint (v1.8.4.7-5d5b)",
+          "weight": 400,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 624,
+          "math": false
+        },
+        {
+          "name": "SpaceMono-Bold.ttf",
+          "bytes": 98232,
+          "sha256": "405e73d41afb7e5906efce206a326af5c956f38e255f35421c260e861e599c59",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacemono/SpaceMono-Bold.ttf",
+          "git_blob": "2c4f2682f915d988e7314544ff7c9e38c8c733f5",
+          "family": "Space Mono",
+          "style": "Bold",
+          "version": "Version 1.003; ttfautohint (v1.8.4.7-5d5b)",
+          "weight": 700,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 624,
+          "math": false
+        },
+        {
+          "name": "SpaceMono-BoldItalic.ttf",
+          "bytes": 111904,
+          "sha256": "cdcc95eddee312879a9728494e595f591cb159f3f276d79bc58673dec7e57138",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacemono/SpaceMono-BoldItalic.ttf",
+          "git_blob": "94fe471ca44eae0cf5a5760df7da25856e39a781",
+          "family": "Space Mono",
+          "style": "Bold Italic",
+          "version": "Version 1.003; ttfautohint (v1.8.4.7-5d5b)",
+          "weight": 700,
+          "italic": true,
+          "axes": {},
+          "unicode_count": 624,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4392,
+          "sha256": "8e4ee42b2553e1e01504e61cb0d46d148cd8c9e5eacaa3622a7df2d4f2955b9f",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/spacemono/OFL.txt",
+          "git_blob": "a72b0a7845bec3214559673ffeba60c816a21841"
+        }
+      ]
+    },
+    {
+      "id": "libertinusmono",
+      "group": "mono",
+      "title": "Libertinus Mono",
+      "description": "搭配 Libertinus Serif 做行內指令或檔名。",
+      "sample": "f(x) => x ** 2",
+      "faces": [
+        {
+          "name": "LibertinusMono-Regular.ttf",
+          "bytes": 153480,
+          "sha256": "98e3326985108f7d427d1f447d4fa00c93f6787bc53b5c15150c115c5b9d9b9a",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusmono/LibertinusMono-Regular.ttf",
+          "git_blob": "dd3bb81d182db5707f16e9c50c9eeb241cd1f5e3",
+          "family": "Libertinus Mono",
+          "style": "Regular",
+          "version": "Version 7.051;RELEASE",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 612,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4993,
+          "sha256": "543bbe3d066d7ee6b062b6911220355c72720dc16003e5086885d6f543a6f376",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/libertinusmono/OFL.txt",
+          "git_blob": "7eed4a8a23816aa34fb7a08f9d382b4dcab316fb"
+        },
+        {
+          "name": "Libertinus-OFL.txt",
+          "bytes": 4426,
+          "sha256": "9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e",
+          "source": "https://github.com/alerque/libertinus/blob/9c31f8b436b8ea33dccffbca3972a88d5ff75b0f/OFL.txt",
+          "git_blob": "e85f1f4c4170ac4844ba066c87a714fa58224430"
+        }
+      ]
+    },
+    {
+      "id": "caveat",
+      "group": "script",
+      "title": "Caveat",
+      "description": "自然的英文手寫字，適合板書補充和箭頭旁的說明。",
+      "sample": "One more idea",
+      "faces": [
+        {
+          "name": "Caveat[wght].ttf",
+          "bytes": 403648,
+          "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/caveat/Caveat%5Bwght%5D.ttf",
+          "git_blob": "f84acf2ce2d1b3329b194749530dbaec047e6df6",
+          "family": "Caveat",
+          "style": "Regular",
+          "version": "Version 2.000",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              700.0
+            ]
+          },
+          "unicode_count": 753,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4385,
+          "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/caveat/OFL.txt",
+          "git_blob": "6e5220c9576d98dfc684e550ddf0d87f68b3edc5"
+        }
+      ]
+    },
+    {
+      "id": "dancingscript",
+      "group": "script",
+      "title": "Dancing Script",
+      "description": "連筆有高低起伏，可做短句與章節開場。",
+      "sample": "One more idea",
+      "faces": [
+        {
+          "name": "DancingScript[wght].ttf",
+          "bytes": 133636,
+          "sha256": "21808625578fe8d8cd10cb684be546dca077b27cd03a53a2f1ec11dc743c924c",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/dancingscript/DancingScript%5Bwght%5D.ttf",
+          "git_blob": "9f521e7fb357ec9ea9820ebd36a9d7b1f72f2935",
+          "family": "Dancing Script",
+          "style": "Regular",
+          "version": "Version 2.001",
+          "weight": 400,
+          "italic": false,
+          "axes": {
+            "wght": [
+              400.0,
+              400.0,
+              700.0
+            ]
+          },
+          "unicode_count": 559,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4443,
+          "sha256": "6f090277c00af96651ce6dbcc38ff1591047a3bffef486e80b6a32e8276a8201",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/dancingscript/OFL.txt",
+          "git_blob": "07ff8df965f089a2b89071b3d46cfd15777634a6"
+        }
+      ]
+    },
+    {
+      "id": "sacramento",
+      "group": "script",
+      "title": "Sacramento",
+      "description": "細長的英文連筆，適合落款與邀請卡。",
+      "sample": "One more idea",
+      "faces": [
+        {
+          "name": "Sacramento-Regular.ttf",
+          "bytes": 79696,
+          "sha256": "9341fda10adbfeb7efc94302b34507a3e227d7e7f5c432df3f5ac8753ff73d24",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/sacramento/Sacramento-Regular.ttf",
+          "git_blob": "cfd2eabc8699f40b4af3fcd82425c2e434377cd4",
+          "family": "Sacramento",
+          "style": "Regular",
+          "version": "Version 1.000",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 370,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4431,
+          "sha256": "2e2cb5a98da665f2ab82a9fd01fb18c2337f845761b0c163f690ed65f3b94677",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/sacramento/OFL.txt",
+          "git_blob": "ab66add4d8995ca32408b2098794791852644676"
+        }
+      ]
+    },
+    {
+      "id": "mashanzheng",
+      "group": "hans",
+      "title": "馬善政毛筆字",
+      "description": "筆畫厚，適合簡中海報或短句題字。",
+      "sample": "山海之间",
+      "faces": [
+        {
+          "name": "MaShanZheng-Regular.ttf",
+          "bytes": 5857936,
+          "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+          "git_blob": "11bbfb9867d70612158229d037e7a5f622bd0e38",
+          "family": "Ma Shan Zheng",
+          "style": "Regular",
+          "version": "Version 2.003",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 7015,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4397,
+          "sha256": "d7bdb1cee215b689e23c2f95672a6084c790542170648267a55114103d756a08",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/mashanzheng/OFL.txt",
+          "git_blob": "9e252e1997092670936a7f1d38560973d919f6b0"
+        }
+      ]
+    },
+    {
+      "id": "zhimangxing",
+      "group": "hans",
+      "title": "志莽行書",
+      "description": "筆勢流動，適合簡中封面大字。",
+      "sample": "山海之间",
+      "faces": [
+        {
+          "name": "ZhiMangXing-Regular.ttf",
+          "bytes": 4063532,
+          "sha256": "644e0cae9b40f0b10ab729a01bd32032e3973bac22be3dccae01bf6ae7fde969",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/zhimangxing/ZhiMangXing-Regular.ttf",
+          "git_blob": "d037d1f00395175de01de33e62957c30a008a1b1",
+          "family": "Zhi Mang Xing",
+          "style": "Regular",
+          "version": "Version 2.001",
+          "weight": 400,
+          "italic": false,
+          "axes": {},
+          "unicode_count": 7015,
+          "math": false
+        }
+      ],
+      "notices": [
+        {
+          "name": "OFL.txt",
+          "bytes": 4397,
+          "sha256": "10947328199e369a3e6b4a67e8e5507ed99d5bbb264a1f156415aa9b665e4d15",
+          "source": "https://github.com/google/fonts/blob/f8656d9819bfc7754f09a597410c58825a5efcfc/ofl/zhimangxing/OFL.txt",
+          "git_blob": "8e1e6c70cd7fad5b34f6337c694fed96b5e38884"
+        }
+      ]
+    }
+  ]
+}

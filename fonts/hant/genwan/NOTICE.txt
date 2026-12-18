@@ -1,0 +1,5 @@
+Notices embedded in the original font files
+
+This is a modified font of SourceHanSerif. Released by Zihi.
+
+See OFL.txt for the full license.

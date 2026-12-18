@@ -1,0 +1,8 @@
+Notices embedded in the original font files
+
+Copyright (c) 2020, Chun yu Yao (<URL|email>),
+with Reserved Font Name NaikaiFont.
+
+Nozomi Seto
+
+See OFL.txt for the full license.

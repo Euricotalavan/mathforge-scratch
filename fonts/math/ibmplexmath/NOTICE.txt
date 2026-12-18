@@ -1,0 +1,5 @@
+Notices embedded in the original font files
+
+Copyright 2020 IBM Corp. All rights reserved.
+
+See OFL.txt for the full license.

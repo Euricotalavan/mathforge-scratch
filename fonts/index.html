@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f1">
+<title>字體選集 · MathForge</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="gallery.css">
+<script defer src="package.js"></script>
+<script defer src="gallery.js"></script>
+</head>
+<body>
+<header>
+  <div class="mast"><b>MathForge</b><span>TYPE COLLECTION</span></div>
+  <nav><a href="sample.pdf">講義樣張 ↗</a><a href="https://github.com/Euricotalavan/mathforge-scratch/tree/main/fonts">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="title">
+    <div><h1>字體選集</h1><p id="stats">繁中、數學與西文字體</p></div>
+    <div class="actions"><button class="solid" id="bulk" disabled>下載全套 ↓</button>
+    <span class="status" id="progress" role="status"></span></div>
+  </section>
+  <section class="toolbar" aria-label="篩選字型">
+    <div id="groups"></div>
+    <input type="search" id="query" placeholder="找字體或用途" aria-label="搜尋字體或用途">
+  </section>
+  <div class="line"><span id="counter" aria-live="polite">正在讀取目錄…</span><span>選一款字體，試排自己的文字</span></div>
+  <section id="grid" aria-label="字樣"></section>
+  <noscript>試字功能需要 JavaScript。請從頁首的 GitHub 取得字體。</noscript>
+</main>
+<footer>
+  <span>每份字體包都保留原授權與版權聲明。可用於出版與商業設計，請勿單獨販售字型檔。</span>
+  <a href="https://openfontlicense.org/open-font-license-official-text/">SIL OFL 1.1 ↗</a>
+</footer>
+<dialog id="test" aria-labelledby="family">
+  <div class="top"><div><div id="kind" class="eyebrow"></div><h2 id="family"></h2></div><button id="close" aria-label="關閉">×</button></div>
+  <p id="description"></p>
+  <div class="controls">
+    <select id="face" aria-label="字型款式"></select>
+    <label>字級 <input type="range" id="size" min="16" max="96" value="50"> <output id="pt" for="size"></output></label>
+  </div>
+  <div id="axes"></div>
+  <textarea id="copy" rows="3" maxlength="600" aria-label="輸入想試排的文字" spellcheck="false"></textarea>
+  <p class="status" id="loading" role="status"></p>
+  <div class="bottom">
+    <div class="links"><a id="source" target="_blank" rel="noopener">原始檔 ↗</a><a target="_blank" rel="noopener" id="license">授權書 ↗</a></div>
+    <button id="download" class="solid">下載字體包 ↓</button>
+  </div>
+  <div id="downloadStatus" role="status" class="status"></div>
+</dialog>
+</body>
+</html>

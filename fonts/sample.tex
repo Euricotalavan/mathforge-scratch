@@ -1,0 +1,84 @@
+% !TeX program = xelatex
+% 在 fonts 目錄執行 xelatex sample.tex。請保留底下的相對路徑。
+\documentclass[11pt,a5paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{fontspec,amsmath,unicode-math}
+\usepackage{xcolor}
+
+\setmainfont{LibertinusSerif}[
+  Path=serif/libertinusserif/, Extension=.ttf,
+  UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-Bold, BoldItalicFont=*-BoldItalic]
+% 用 \zh{中文} 切換到繁中字體，無須安裝 xeCJK。
+\newfontfamily\han{NotoSerifTC}[
+  Path=hant/notoseriftc/, Extension=.otf,
+  UprightFont=*-Regular, BoldFont=*-Bold]
+\newcommand{\zh}[1]{{\han #1}}
+\setmathfont{STIXTwoMath-Regular.ttf}[Path=math/stixtwomath/]
+
+\definecolor{ink}{HTML}{192D3D}
+\definecolor{accent}{HTML}{A43D24}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.18}
+\begin{document}
+\color{ink}
+{\small\color{accent}\textbf{MathForge}\hfill Calculus \enspace / \enspace 01}
+\par\hrule
+\vspace{7mm}
+
+{\LARGE\bfseries\zh{階梯和斜線之間}}\par
+{\large\itshape Riemann sums and the area of a triangle}
+
+\vspace{5mm}
+\zh{把} $[0,1]$ \zh{等分成} $n$ \zh{段，以每段右端點的函數值為高，}\par
+\zh{畫出一排階梯。階梯超出直線} $y=x$ \zh{的面積有多大？}
+\[
+ S_n = \sum_{k=1}^{n}\frac{k}{n}\cdot\frac{1}{n}
+     = \frac{n(n+1)}{2n^2}
+     = \frac{1}{2}+\frac{1}{2n}.
+\]
+\zh{直線下方的三角形面積是} $\tfrac12$\zh{。相減就得到}
+\[
+ \color{accent} S_n-\int_0^1 x\,\mathrm{d}x = \frac{1}{2n}.
+\]
+
+\textbf{\zh{換個角度看}}\quad
+\zh{每一階多出一個小三角形，}\par
+\zh{底和高都是} $1/n$\zh{。把這} $n$ \zh{個小三角形加起來，}\par
+\zh{面積恰好也是} $n\cdot\tfrac12(1/n)^2=1/(2n)$\zh{。}
+
+% 以四段為例，橘色階梯與對角線之間有四個小三角形。
+\vfill
+\begin{minipage}[c]{.42\linewidth}
+\centering
+\setlength{\unitlength}{17pt}
+\begin{picture}(5,5)(-.6,-.6)
+  \thinlines
+  \put(0,0){\line(1,0){4.3}}
+  \put(0,0){\line(0,1){4.3}}
+  \multiput(1,0)(1,0){3}{\color{ink!30}\line(0,1){1}}
+  \multiput(2,1)(1,0){2}{\color{ink!30}\line(0,1){1}}
+  \put(3,2){\color{ink!30}\line(0,1){1}}
+  \put(4,0){\color{ink!30}\line(0,1){4}}
+  \thicklines
+  \put(0,0){\line(1,1){4}}
+  \multiput(0,0)(1,1){4}{\color{accent}\line(0,1){1}}
+  \multiput(0,1)(1,1){4}{\color{accent}\line(1,0){1}}
+  \put(-.2,-.3){\makebox(0,0){\small $0$}}
+  \put(4,-.4){\makebox(0,0){\small $1$}}
+  \put(-.4,4){\makebox(0,0){\small $1$}}
+\end{picture}
+\end{minipage}%
+\begin{minipage}[c]{.58\linewidth}
+\zh{例如} $n=4$ \zh{時，}
+\[
+  S_4-\frac12 = 4 \cdot \frac12 \left(\frac14\right)^2
+              = \frac18 .
+\]
+\end{minipage}
+\vfill
+\hrule
+{\small\itshape If you double the number of steps, what happens to the error?}
+\end{document}
