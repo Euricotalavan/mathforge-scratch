@@ -65,9 +65,9 @@ const FontPack = (() => {
     if (hex !== file.sha256) throw new Error('內容與目錄紀錄不符 · ' + file.name);
     return bytes;
   }
-  async function pack(families, progress) {
+  async function pack(families, progress, english = false) {
     const zip = new Archive(), all = families.length > 1;
-    const root = (all ? 'MathForge-Fonts' : families[0].id) + '/';
+    const root = (all ? (english ? 'MathForge-English' : 'MathForge-Fonts') : families[0].id) + '/';
     const manifest = [];
     for (const [i,f] of families.entries()) {
       const prefix = all ? f.group + '/' + f.id + '/' : '';
@@ -82,7 +82,8 @@ const FontPack = (() => {
     zip.add(root + 'SHA256SUMS', enc.encode(manifest.map(x => x.join('  ')).join('\n') + '\n'));
     const record = {license: 'OFL-1.1', families};
     zip.add(root + 'sources.json', enc.encode(JSON.stringify(record, (k,v) => k === 'parts' ? undefined : v, 2) + '\n'));
-    if (all) for (const path of ['sample.tex','sample.pdf']) zip.add(root + path, await get(path));
+    if (all && !english) for (const path of ['sample.tex','sample.pdf']) zip.add(root + path, await get(path));
+    if (all) zip.add(root + 'English-Type.pdf', await get('English-Type.pdf'));
     return zip.finish();
   }
   return {read, pack};

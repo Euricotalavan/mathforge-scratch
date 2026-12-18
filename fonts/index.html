@@ -6,19 +6,19 @@
 <meta name="theme-color" content="#f8f7f1">
 <title>字體選集 · MathForge</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="gallery.css">
-<script defer src="package.js"></script>
-<script defer src="gallery.js"></script>
+<link rel="stylesheet" href="gallery.css?v=2">
+<script defer src="package.js?v=2"></script>
+<script defer src="gallery.js?v=2"></script>
 </head>
 <body>
 <header>
   <div class="mast"><b>MathForge</b><span>TYPE COLLECTION</span></div>
-  <nav><a href="sample.pdf">講義樣張 ↗</a><a href="https://github.com/Euricotalavan/mathforge-scratch/tree/main/fonts">GitHub ↗</a></nav>
+  <nav><a id="sample" href="sample.pdf">講義樣張 ↗</a><a href="https://github.com/Euricotalavan/mathforge-scratch/tree/main/fonts">GitHub ↗</a></nav>
 </header>
 <main>
   <section class="title">
-    <div><h1>字體選集</h1><p id="stats">繁中、數學與西文字體</p></div>
-    <div class="actions"><button class="solid" id="bulk" disabled>下載全套 ↓</button>
+    <div><h1 id="heading">字體選集</h1><p id="stats">繁中、數學與西文字體</p></div>
+    <div class="actions"><div class="buttons"><a id="switch" href="?collection=english">只看英文 →</a><button class="solid" id="bulk" disabled>下載全套 ↓</button></div>
     <span class="status" id="progress" role="status"></span></div>
   </section>
   <section class="toolbar" aria-label="篩選字型">
